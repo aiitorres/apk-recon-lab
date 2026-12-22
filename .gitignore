@@ -1,0 +1,13 @@
+# APKs reales (no se versionan los binarios de muestra)
+samples/*
+!samples/.gitkeep
+
+# Salidas de decompilación (regenerables, pueden ser enormes)
+decompiled/apktool/*
+!decompiled/apktool/.gitkeep
+decompiled/jadx/*
+!decompiled/jadx/.gitkeep
+
+# Varios
+*.log
+.DS_Store
