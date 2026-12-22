@@ -63,4 +63,4 @@ Esto genera:
 
 ## Licencia
 
-Uso personal / educativo.
+Uso personal
